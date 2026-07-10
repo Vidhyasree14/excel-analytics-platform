@@ -31,7 +31,7 @@ export default function Login() {
             <span className="w-2 h-2 rounded-full bg-white glow-dot" />
           </span>
           <h1 className="font-display font-extrabold text-2xl tracking-tight">Ledger</h1>
-          <p className="text-xs text-muted dark:text-muted-dark mt-1">Excel &amp; CSV analytics, powered by AI</p>
+          <p className="text-xs text-muted dark:text-muted-dark mt-1">Excel &amp; CSV analytics</p>
         </div>
         <form onSubmit={handleSubmit} className="card shadow-soft p-7 space-y-4">
           <h2 className="font-display font-bold text-lg mb-1">Welcome back</h2>
