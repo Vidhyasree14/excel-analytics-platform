@@ -118,7 +118,7 @@ def _ask_gemini(system_prompt, messages):
         for m in messages[:-1]
     ]
     chat = client.chats.create(
-        model="gemini-flash-latest",
+        model="gemini-2.0-flash",
         config=types.GenerateContentConfig(system_instruction=system_prompt),
         history=history,
     )
